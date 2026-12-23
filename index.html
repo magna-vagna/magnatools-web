@@ -30,19 +30,27 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>Video to Audio Converter</title>
+  <title>MagnaTools — Video to Audio</title>
   <link rel="manifest" href="manifest.json">
   <script src="ffmpeg_bridge.js" defer></script>
+  <style>
+    body { margin: 0; background: #F8FAFC; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    #loading-splash {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      height: 100vh; color: #334155; gap: 12px;
+    }
+    .spinner {
+      width: 32px; height: 32px; border: 3px solid #E2E8F0; border-top-color: #4F46E5;
+      border-radius: 50%; animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
 </head>
 <body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
+  <div id="loading-splash">
+    <div class="spinner"></div>
+    <div style="font-size: 15px; font-weight: 600;">Loading MagnaTools...</div>
+  </div>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

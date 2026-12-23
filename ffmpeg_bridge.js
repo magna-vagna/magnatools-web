@@ -238,6 +238,10 @@
       }
     },
 
+    preload() {
+      ensureLoaded(() => {}).catch(() => {});
+    },
+
     cancel() {
       isCancelled = true;
       if (ffmpegInstance) {
